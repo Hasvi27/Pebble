@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Pebble</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Write something small to someone. It becomes a place they can walk through.">
+<meta property="og:title" content="Someone left you a pebble"><meta property="og:description" content="Pick it up. There's a place inside, made from what they wrote.">
+<meta name="theme-color" content="#cfd8d2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 19c0-8 6-13 14-13 7 0 11 4 11 11s-6 10-13 10S4 25 4 19z' fill='%2331504a'/%3E%3Cpath d='M6 21c7-1 14-5 21-11' stroke='%23eef3ef' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head><body data-view="write">
+<canvas id="c" aria-hidden="true"></canvas><canvas id="g" aria-hidden="true"></canvas>
+<p id="mark">Pebble</p>
+
+<main id="write">
+<h1>Write something small. It becomes a place they can walk through.</h1>
+<form id="letter" autocomplete="off">
+<p class="row"><label for="to">For</label><input id="to" maxlength="28" placeholder="their name" autocapitalize="words"></p>
+<label class="sr" for="txt">Your letter. Each line becomes something they walk to.</label>
+<textarea id="txt" rows="5" maxlength="640" placeholder="Each line becomes something they walk to."></textarea>
+<p class="row"><label for="from">From</label><input id="from" maxlength="28" placeholder="you" autocapitalize="words"></p>
+</form>
+<p id="why" aria-live="polite"></p>
+<p class="acts"><button class="stone" id="walk">Walk through it</button><button class="quiet" id="nudge">Help me start</button><button class="quiet" id="eg">See an example</button></p>
+</main>
+
+<main id="gift" hidden>
+<h1 id="gh"></h1><p id="gs">Someone left you a pebble.</p>
+<button class="stone" id="pick">Pick it up</button>
+</main>
+
+<main id="path" hidden>
+<div id="say" aria-live="polite"><p id="line"></p><p id="sub"></p></div>
+<div id="nav"><div id="cairn" role="img"></div><button class="stone" id="next">Keep walking</button></div>
+<div id="end" hidden></div>
+<p id="tools"><button class="quiet" id="snd" aria-pressed="false">Turn sound on</button><button class="quiet" id="leave">Leave</button></p>
+</main>
+<p id="toast" role="status"></p>
+<script src="words.js"></script><script src="world.js"></script><script src="garden.js"></script><script src="app.js"></script>
+</body></html>
