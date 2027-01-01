@@ -17,16 +17,16 @@
 <form id="letter" autocomplete="off">
 <p class="row"><label for="to">For</label><input id="to" maxlength="28" placeholder="their name" autocapitalize="words"></p>
 <ol id="pts">
-<li class="row"><label for="p1"><span class="sr">Line </span>1</label><input id="p1" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p1"></output></li>
-<li class="row"><label for="p2"><span class="sr">Line </span>2</label><input id="p2" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p2"></output></li>
-<li class="row"><label for="p3"><span class="sr">Line </span>3</label><input id="p3" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p3"></output></li>
-<li class="row"><label for="p4"><span class="sr">Line </span>4</label><input id="p4" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p4"></output></li>
-<li class="row"><label for="p5"><span class="sr">Line </span>5</label><input id="p5" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p5"></output></li>
+<li class="row"><label for="p1"><span class="sr">Line </span>1</label><input id="p1" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p1"></output><span class="vc" hidden><button type="button" class="r" data-i="1">Record</button><button type="button" class="d" data-i="1" hidden>Redo</button></span></li>
+<li class="row"><label for="p2"><span class="sr">Line </span>2</label><input id="p2" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p2"></output><span class="vc" hidden><button type="button" class="r" data-i="2">Record</button><button type="button" class="d" data-i="2" hidden>Redo</button></span></li>
+<li class="row"><label for="p3"><span class="sr">Line </span>3</label><input id="p3" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p3"></output><span class="vc" hidden><button type="button" class="r" data-i="3">Record</button><button type="button" class="d" data-i="3" hidden>Redo</button></span></li>
+<li class="row"><label for="p4"><span class="sr">Line </span>4</label><input id="p4" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p4"></output><span class="vc" hidden><button type="button" class="r" data-i="4">Record</button><button type="button" class="d" data-i="4" hidden>Redo</button></span></li>
+<li class="row"><label for="p5"><span class="sr">Line </span>5</label><input id="p5" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p5"></output><span class="vc" hidden><button type="button" class="r" data-i="5">Record</button><button type="button" class="d" data-i="5" hidden>Redo</button></span></li>
 </ol>
 <p class="row"><label for="from">From</label><input id="from" maxlength="28" placeholder="you" autocapitalize="words"></p>
 </form>
 <p id="why" aria-live="polite"></p>
-<p class="acts"><button class="stone" id="walk">Walk through it</button><button class="quiet" id="nudge">Help me start</button><button class="quiet" id="eg">See an example</button></p>
+<p class="acts"><button class="stone" id="walk">Walk through it</button><button class="quiet" id="nudge">Help me start</button><button class="quiet" id="eg">See an example</button><button class="quiet" id="vo" aria-pressed="false">Add your voice (optional)</button></p>
 </main>
 
 <main id="gift" hidden>
@@ -42,6 +42,7 @@
 <p id="tools"><button class="quiet" id="snd" aria-pressed="false">Turn sound on</button><button class="quiet" id="leave">Leave</button></p>
 </main>
 <dialog id="send" aria-labelledby="sh"><h2 id="sh"></h2><img id="ci" alt=""><p id="sn"></p><p class="acts"><button class="stone" id="s1"></button><button class="quiet" id="s2"></button><button class="quiet" id="sx">Close</button></p></dialog>
+<dialog id="reply" aria-labelledby="rh"><h2 id="rh">Which one stayed with you?</h2><div id="rl"></div><p class="acts"><button class="quiet" id="rx">Close</button></p></dialog>
 <p id="toast" role="status"></p>
-<script src="words.js"></script><script src="world.js"></script><script src="garden.js"></script><script src="app.js"></script>
+<script src="words.js"></script><script src="world.js"></script><script src="garden.js"></script><script src="voice.js"></script><script src="app.js"></script>
 </body></html>

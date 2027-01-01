@@ -10,7 +10,9 @@ Made by [Hasvi Muriki](https://hasvimuriki.com).
 
 ## How it works
 
-- The whole letter travels inside the link. Nothing is stored on a server, but anyone who has the link can read it.
+- The whole letter travels inside the link. The letter is never stored on a server, but anyone who has the link can read it.
+- You can record yourself reading any line (optional). Recordings are locked in your browser before they're uploaded, and the key only travels in the link, so the server can't play them. They're deleted after 90 days and the letter keeps working.
+- Whoever finds a pebble can answer it. They pick the line that stayed with them and it opens their own chat.
 - When you send a pebble you also get a card with their name on it. The card is drawn in your browser, so the names never go to a server.
 - There are no photos, videos or 3D models. The sand, the pebble and the landscape are worked out while you watch.
 - The sound is made from the same letter.
@@ -21,7 +23,9 @@ Made by [Hasvi Muriki](https://hasvimuriki.com).
 |---|---|
 | `index.html`, `style.css` | The page and how it looks |
 | `app.js` | Writing, walking, sending and sound |
-| `words.js` | Which words build what |
+| `words.js` | Reads each line and decides what it builds |
+| `voice.js` | Recording, locking and playing your voice |
+| `api/voice.js`, `package.json` | Keeps the locked recordings (Vercel Blob, private store) |
 | `garden.js` | The raked sand and the pebble |
 | `world.js` | The place inside |
 | `card.jpg` | The picture chat apps show with a link |
@@ -29,6 +33,6 @@ Made by [Hasvi Muriki](https://hasvimuriki.com).
 
 ## Run it on your computer
 
-Run `python3 -m http.server 8000` in this folder, then open http://localhost:8000.
+Run `python3 -m http.server 8000` in this folder, then open http://localhost:8000. Saving a recording only works on Vercel, with a private Blob store connected to the project.
 
 Written with help from Claude.
