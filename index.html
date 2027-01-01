@@ -2,9 +2,9 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>Pebble</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Write something small to someone. It becomes a place they can walk through.">
+<meta name="description" content="Write a few small things to someone. They become a place they can walk through.">
 <meta property="og:title" content="Someone left you a pebble"><meta property="og:description" content="Pick it up. There's a place inside, made from what they wrote.">
-<meta property="og:type" content="website"><meta property="og:url" content="https://leaveapebble.vercel.app/"><meta property="og:image" content="https://leaveapebble.vercel.app/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A boat, a fire, a swing, a lantern, a door and two chairs by the sea at night"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Pebble"><meta property="og:image" content="https://leaveapebble.vercel.app/card.jpg"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:image" content="https://leaveapebble.vercel.app/card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A boat, a fire, a swing, a lantern, a door and two chairs by the sea at night"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#cfd8d2">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 19c0-8 6-13 14-13 7 0 11 4 11 11s-6 10-13 10S4 25 4 19z' fill='%2331504a'/%3E%3Cpath d='M6 21c7-1 14-5 21-11' stroke='%23eef3ef' stroke-width='2' fill='none'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
@@ -13,11 +13,16 @@
 <p id="mark">Pebble</p>
 
 <main id="write">
-<h1>Write something small. It becomes a place they can walk through.</h1>
+<h1>Write five small things. They become a place to walk through.</h1>
 <form id="letter" autocomplete="off">
 <p class="row"><label for="to">For</label><input id="to" maxlength="28" placeholder="their name" autocapitalize="words"></p>
-<label class="sr" for="txt">Your letter. Each line becomes something they walk to.</label>
-<textarea id="txt" rows="5" maxlength="640" placeholder="Each line becomes something they walk to."></textarea>
+<ol id="pts">
+<li class="row"><label for="p1"><span class="sr">Line </span>1</label><input id="p1" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p1"></output></li>
+<li class="row"><label for="p2"><span class="sr">Line </span>2</label><input id="p2" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p2"></output></li>
+<li class="row"><label for="p3"><span class="sr">Line </span>3</label><input id="p3" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p3"></output></li>
+<li class="row"><label for="p4"><span class="sr">Line </span>4</label><input id="p4" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p4"></output></li>
+<li class="row"><label for="p5"><span class="sr">Line </span>5</label><input id="p5" maxlength="90" enterkeyhint="next" autocapitalize="sentences"><output for="p5"></output></li>
+</ol>
 <p class="row"><label for="from">From</label><input id="from" maxlength="28" placeholder="you" autocapitalize="words"></p>
 </form>
 <p id="why" aria-live="polite"></p>
@@ -35,6 +40,7 @@
 <div id="end" hidden></div>
 <p id="tools"><button class="quiet" id="snd" aria-pressed="false">Turn sound on</button><button class="quiet" id="leave">Leave</button></p>
 </main>
+<dialog id="send" aria-labelledby="sh"><h2 id="sh"></h2><img id="ci" alt=""><p id="sn"></p><p class="acts"><button class="stone" id="s1"></button><button class="quiet" id="s2"></button><button class="quiet" id="sx">Close</button></p></dialog>
 <p id="toast" role="status"></p>
 <script src="words.js"></script><script src="world.js"></script><script src="garden.js"></script><script src="app.js"></script>
 </body></html>
