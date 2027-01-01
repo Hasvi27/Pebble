@@ -31,6 +31,7 @@ main{position:fixed}
 
 #gift{left:clamp(18px,4vw,64px);top:0;bottom:0;width:min(39vw,590px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;pointer-events:none}#gift button{pointer-events:auto}
 #gift h1{font-size:clamp(40px,6.4vw,104px);overflow-wrap:anywhere;font-weight:750;line-height:1.05;letter-spacing:-.02em}#gs{margin:10px 0 26px;font-size:clamp(20px,1.9vw,28px)}
+#gn{margin-top:14px;font-size:16px;color:var(--soft)}
 #write,#gift{transition:opacity .45s,transform .7s var(--out)}.off{opacity:0;transform:translateY(14px);pointer-events:none}
 
 #path{inset:0;color:#fff;pointer-events:none;text-shadow:0 1px 3px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.6);opacity:0;transition:opacity .8s}#path.on{opacity:1}#path::before{content:"";position:absolute;inset:auto 0 0;height:56%;background:linear-gradient(transparent,rgba(4,10,12,.68));z-index:-1}#path button{pointer-events:auto}
