@@ -11,10 +11,10 @@ Made by [Hasvi Muriki](https://hasvimuriki.com).
 ## How it works
 
 - The whole letter travels inside the link. The letter is never stored on a server, but anyone who has the link can read it.
-- You can record yourself reading any line (optional). Recordings are locked in your browser before they're uploaded, and the key only travels in the link, so the server can't play them. They're deleted after 90 days and the letter keeps working.
+- You can add a photo to any line, or record yourself reading it (both optional). A photo stands in a wooden frame where its line is. Photos are made smaller first, which also removes where and when they were taken. Photos and recordings are locked in your browser before they're uploaded, and the key only travels in the link, so the server can't open them. They're deleted after 90 days and the letter keeps working.
 - Whoever finds a pebble can answer it. They pick the line that stayed with them and it opens their own chat.
 - When you send a pebble you also get a card with their name on it. The card is drawn in your browser, so the names never go to a server.
-- There are no photos, videos or 3D models. The sand, the pebble and the landscape are worked out while you watch.
+- There are no 3D models. The sand, the pebble and the landscape are worked out while you watch.
 - The sound is made from the same letter.
 
 ## Files
@@ -25,7 +25,8 @@ Made by [Hasvi Muriki](https://hasvimuriki.com).
 | `app.js` | Writing, walking, sending and sound |
 | `words.js` | Reads each line and decides what it builds |
 | `voice.js` | Recording, locking and playing your voice |
-| `api/voice.js`, `package.json` | Keeps the locked recordings (Vercel Blob, private store) |
+| `photo.js` | Shrinking and framing your photos |
+| `api/voice.js`, `package.json` | Keeps the locked photos and recordings (Vercel Blob, private store) |
 | `garden.js` | The raked sand and the pebble |
 | `world.js` | The place inside |
 | `card.jpg` | The picture chat apps show with a link |
@@ -33,6 +34,6 @@ Made by [Hasvi Muriki](https://hasvimuriki.com).
 
 ## Run it on your computer
 
-Run `python3 -m http.server 8000` in this folder, then open http://localhost:8000. Saving a recording only works on Vercel, with a private Blob store connected to the project.
+Run `python3 -m http.server 8000` in this folder, then open http://localhost:8000. Saving photos or recordings only works on Vercel, with a private Blob store connected to the project.
 
 Written with help from Claude.
