@@ -1,8 +1,8 @@
-// Keeps voice recordings for pebbles. They arrive already locked: the key travels only inside the link
-// (after the #), which browsers never send to a server. So nobody here can listen to them.
+// Keeps voice recordings and photos for pebbles. They arrive already locked: the key travels only inside the link
+// (after the #), which browsers never send to a server. So nobody here can hear or see them.
 import { put, get } from '@vercel/blob';
 
-const DAYS = 90, MAX = 1_600_000, ID = /^[a-z0-9]{20}$/;
+const DAYS = 90, MAX = 2_000_000, ID = /^[a-z0-9]{20}$/;
 const no = (status, error) => Response.json({ error }, { status });
 
 export async function POST(request) {
